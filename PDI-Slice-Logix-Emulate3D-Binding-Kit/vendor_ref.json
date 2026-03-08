@@ -1,0 +1,5 @@
+﻿{
+  "vendor_repo": "https://github.com/kevinlrankin-ux/ccbp-logix-emulate3d-binding-kit",
+  "integration_mode": "immutable_input",
+  "notes": "PDI consumes this repository as a simulation-domain source and does not modify vendor contents directly."
+}

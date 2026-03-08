@@ -1,0 +1,23 @@
+﻿slice_name: logix-emulate3d-binding-kit
+
+purpose: wrapper slice for Emulate3D simulation binding environment
+
+produces:
+  - simulation_binding_environment
+  - digital_twin_surface
+
+consumes:
+  - emulate3d_vendor_repo
+  - simulation_runtime
+
+modifies:
+  - simulation/
+  - docs/
+  - contracts/
+
+templates:
+  - templates/simulation/README.md
+
+governance_ready:
+  - simulation_parity
+  - simulation_boundary
